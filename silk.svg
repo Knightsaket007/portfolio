@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#5486ca" stop-opacity="0"/>
+      <stop offset=".52" stop-color="#5968d3" stop-opacity=".34"/>
+      <stop offset=".8" stop-color="#8a96ed" stop-opacity=".74"/>
+      <stop offset="1" stop-color="#796ace" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="side" href="#fold" x1="1" x2="0"/>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <g filter="url(#soft)">
+    <path fill="url(#fold)" d="M-280 -150H580C492 96 185 202 203 512S20 865 -180 990Z"/>
+    <path fill="url(#fold)" opacity=".65" d="M-210 1050V190C370 532 -50 695 586 1050Z"/>
+    <path fill="url(#side)" d="M1690 1110H855C1220 875 1010 510 1610 172Z"/>
+    <path fill="url(#side)" opacity=".65" d="M1560 -120H920C1380 82 1078 377 1580 600Z"/>
+  </g>
+</svg>

@@ -1,1084 +1,449 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Saket Sourav — Fullstack Developer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Geist:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
-        rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="./style.css">
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    fontFamily: {
-                        syne: ['Syne', 'sans-serif'],
-                        geist: ['Geist', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    },
-                    colors: {
-                        ink: { DEFAULT: '#0f0f0e', muted: '#72726b', faint: '#b8b8b0', 2: '#3a3a36' },
-                        surface: { DEFAULT: '#fafaf8', 2: '#f2f1ee', 3: '#eae9e4' },
-                        bdr: { DEFAULT: '#e0deda', 2: '#cccac4' },
-                        accent: { DEFAULT: '#1c6b47', soft: '#dcf0e7', dim: 'rgba(28,107,71,0.12)' },
-                    },
-                    backgroundImage: {
-                        /* line grid for hero */
-                        'grid-lines': "linear-gradient(to right, #e0deda 1px, transparent 1px), linear-gradient(to bottom, #e0deda 1px, transparent 1px)",
-                        'grid-lines-dark': "linear-gradient(to right, #242420 1px, transparent 1px), linear-gradient(to bottom, #242420 1px, transparent 1px)",
-                    },
-                    backgroundSize: {
-                        'grid': '48px 48px',
-                    },
-                    keyframes: {
-                        float1: { '0%,100%': { transform: 'translate(0,0)' }, '50%': { transform: 'translate(30px,25px)' } },
-                        float2: { '0%,100%': { transform: 'translate(0,0)' }, '50%': { transform: 'translate(-25px,-20px)' } },
-                        'badge-pulse': { '0%,100%': { opacity: '1', transform: 'scale(1)' }, '50%': { opacity: '0.45', transform: 'scale(0.75)' } },
-                        'scroll-fade': { '0%,100%': { opacity: '1', transform: 'translateY(0)' }, '50%': { opacity: '0.35', transform: 'translateY(6px)' } },
-                        reveal: { from: { opacity: '0', transform: 'translateY(18px)' }, to: { opacity: '1', transform: 'translateY(0)' } },
-                    },
-                    animation: {
-                        float1: 'float1 10s ease-in-out infinite',
-                        float2: 'float2 12s ease-in-out infinite',
-                        float3: 'float1 9s ease-in-out infinite reverse',
-                        'badge-pulse': 'badge-pulse 2s ease-in-out infinite',
-                        'scroll-fade': 'scroll-fade 2.2s ease-in-out infinite',
-                    },
-                    transitionDelay: { '80': '80ms', '160': '160ms', '240': '240ms', '320': '320ms', '400': '400ms' },
-                }
-            }
-        }
-    </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saket Sourav | Frontend-Focused Full-Stack Software Engineer</title>
+  <meta name="description" content="Frontend-focused full-stack software engineer building data-driven applications, SaaS products and business-oriented software solutions using React, Next.js, TypeScript and Node.js.">
+  <link rel="canonical" href="https://saketsourav.online/">
+  <link rel="icon" href="mark.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://saketsourav.online/">
+  <meta property="og:title" content="Saket Sourav | Frontend-Focused Full-Stack Software Engineer">
+  <meta property="og:description" content="Frontend-focused full-stack software engineer building data-driven applications, SaaS products and business-oriented software solutions using React, Next.js, TypeScript and Node.js.">
+  <meta property="og:image" content="https://saketsourav.online/preview.png">
+  <meta property="og:image:alt" content="Saket Sourav, Frontend-Focused Full-Stack Software Engineer">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light')
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+  <script defer src="site.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://saketsourav.online/",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Saket Sourav",
+    "url": "https://saketsourav.online/",
+    "jobTitle": "Frontend-Focused Full-Stack Software Engineer",
+    "sameAs": [
+      "https://github.com/Knightsaket007",
+      "https://www.linkedin.com/in/saket-sourav-755115285"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Veenus Mind Media"
+    },
+    "knowsAbout": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Reservation systems",
+      "CRM integration"
+    ]
+  },
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "BookNevo",
+      "description": "An independent product for restaurants to manage reservations, define availability and take bookings on their own websites.",
+      "creativeWorkStatus": "Pre-launch",
+      "url": "https://saketsourav.online/#booknevo",
+      "about": {
+        "@type": "Thing",
+        "name": "BookNevo",
+        "url": "https://booknevo.com/"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Sunrise Auto Sales",
+      "description": "Vehicle inventory management, website administration and CRM integration for a Canadian dealership.",
+      "creativeWorkStatus": "Delivered at Veenus Mind Media",
+      "url": "https://saketsourav.online/#sunrise",
+      "about": {
+        "@type": "Thing",
+        "name": "Sunrise Auto Sales",
+        "url": "https://sunriseautosales.ca/"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Interactive Flight Seat Map",
+      "description": "A data-driven cabin layout that lets travellers choose seats during flight booking.",
+      "creativeWorkStatus": "Commercial work",
+      "url": "https://saketsourav.online/#seats"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Multi-Role CRM Platform",
+      "description": "Wolves International CRM gives administrators, employees and agents distinct views of their operational data.",
+      "creativeWorkStatus": "User acceptance testing",
+      "url": "https://saketsourav.online/#crm",
+      "about": {
+        "@type": "Thing",
+        "name": "Multi-Role CRM Platform",
+        "url": "https://www.wolvesint.ae/"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Backdrop Master / Picfer",
+      "description": "A browser editor for removing backgrounds, arranging layers and placing text behind a subject.",
+      "creativeWorkStatus": "Personal project",
+      "url": "https://saketsourav.online/#picfer",
+      "about": {
+        "@type": "Thing",
+        "name": "Backdrop Master / Picfer",
+        "url": "https://backdrop-master-07.vercel.app/"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Interactive 3D Globe",
+      "description": "An interactive WebGL globe with configurable location markers and labels.",
+      "creativeWorkStatus": "Personal project",
+      "url": "https://saketsourav.online/#globe",
+      "about": {
+        "@type": "Thing",
+        "name": "Interactive 3D Globe",
+        "url": "https://glob3d.netlify.app/"
+      }
+    }
+  ]
+}
+  </script>
 </head>
-
 <body>
-
-    <!-- ════════════════════════ NAVBAR ════════════════════════ -->
-    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 h-[52px] flex items-center border-b backdrop-blur-xl"
-        style="background:rgba(250,250,248,.82);border-color:var(--border);transition:background .35s,border-color .35s;">
-        <style>
-            .dark #navbar {
-                background: rgba(12, 12, 11, .88) !important;
-            }
-        </style>
-        <div class="max-w-[1080px] w-full mx-auto px-6 flex items-center justify-between">
-            <!-- Logo -->
-            <a href="#" class="font-syne font-bold text-[15px] tracking-tight no-underline"
-                style="color:var(--ink)">SS.</a>
-
-            <!-- Desktop links -->
-            <div class="hidden md:flex items-center gap-7">
-                <a href="#about"
-                    class="nav-link font-geist text-[13px] font-medium no-underline transition-colors duration-200"
-                    style="color:var(--ink-muted)">About</a>
-                <a href="#skills"
-                    class="nav-link font-geist text-[13px] font-medium no-underline transition-colors duration-200"
-                    style="color:var(--ink-muted)">Skills</a>
-                <a href="#projects"
-                    class="nav-link font-geist text-[13px] font-medium no-underline transition-colors duration-200"
-                    style="color:var(--ink-muted)">Projects</a>
-                <a href="#experience"
-                    class="nav-link font-geist text-[13px] font-medium no-underline transition-colors duration-200"
-                    style="color:var(--ink-muted)">Experience</a>
-                <a href="#contact"
-                    class="nav-link font-geist text-[13px] font-medium no-underline transition-colors duration-200"
-                    style="color:var(--ink-muted)">Contact</a>
-            </div>
-            <style>
-                .nav-link:hover {
-                    color: var(--ink) !important;
-                }
-            </style>
-
-            <div class="flex items-center gap-2.5">
-                <!-- Theme toggle -->
-                <button id="theme-toggle" aria-label="Toggle theme"
-                    class="w-[30px] h-[30px] flex items-center justify-center rounded-[7px] border cursor-pointer transition-colors duration-200"
-                    style="border-color:var(--border);background:var(--surface-2);color:var(--ink-muted)">
-                    <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-                    </svg>
-                    <svg id="icon-sun" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round" style="display:none">
-                        <circle cx="12" cy="12" r="5" />
-                        <line x1="12" y1="1" x2="12" y2="3" />
-                        <line x1="12" y1="21" x2="12" y2="23" />
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-                        <line x1="1" y1="12" x2="3" y2="12" />
-                        <line x1="21" y1="12" x2="23" y2="12" />
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-                    </svg>
-                </button>
-                <!-- Hamburger -->
-                <button id="hamburger" class="md:hidden p-1 cursor-pointer border-none bg-transparent"
-                    style="color:var(--ink)" aria-label="Menu">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="3" y1="6" x2="21" y2="6" />
-                        <line x1="3" y1="12" x2="21" y2="12" />
-                        <line x1="3" y1="18" x2="21" y2="18" />
-                    </svg>
-                </button>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Mobile menu overlay -->
-    <div id="mobile-menu" class="fixed inset-0 z-[200] flex-col items-center justify-center gap-9"
-        style="background:var(--surface)">
-        <button id="close-menu" class="absolute top-4 right-5 border-none bg-transparent cursor-pointer"
-            style="color:var(--ink)">
-            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2">
-                <line x1="18" y1="6" x2="6" y2="18" />
-                <line x1="6" y1="6" x2="18" y2="18" />
-            </svg>
-        </button>
-        <a href="#about" class="nav-link font-geist text-xl font-medium no-underline"
-            style="color:var(--ink-muted)">About</a>
-        <a href="#skills" class="nav-link font-geist text-xl font-medium no-underline"
-            style="color:var(--ink-muted)">Skills</a>
-        <a href="#projects" class="nav-link font-geist text-xl font-medium no-underline"
-            style="color:var(--ink-muted)">Projects</a>
-        <a href="#experience" class="nav-link font-geist text-xl font-medium no-underline"
-            style="color:var(--ink-muted)">Experience</a>
-        <a href="#contact" class="nav-link font-geist text-xl font-medium no-underline"
-            style="color:var(--ink-muted)">Contact</a>
+<a class="skip" href="#hero">Skip to content</a>
+<header>
+  <nav aria-label="Main">
+    <a class="brand" href="#hero"><img src="mark.svg" width="34" height="34" alt="">Saket Sourav</a>
+    <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button>
+    <div id="links">
+      <a href="#projects">Work</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
     </div>
-
-
-    <!-- ════════════════════════ HERO ════════════════════════ -->
-    <section id="hero"
-        class="relative min-h-svh flex flex-col items-center justify-center pt-20 pb-16 px-6 overflow-hidden">
-
-        <!-- Line grid background -->
-        <div class="hero-grid"></div>
-
-        <!-- Ambient blobs -->
-        <div class="absolute w-[480px] h-[480px] rounded-full pointer-events-none -top-24 -left-20 blur-[90px] animate-float1"
-            style="background:radial-gradient(circle,rgba(28,107,71,.13) 0%,transparent 70%)"></div>
-        <div class="absolute w-[360px] h-[360px] rounded-full pointer-events-none bottom-0 -right-14 blur-[90px] animate-float2"
-            style="background:radial-gradient(circle,rgba(176,125,58,.08) 0%,transparent 70%)"></div>
-        <div class="absolute w-[280px] h-[280px] rounded-full pointer-events-none top-1/3 left-[60%] blur-[90px] animate-float3"
-            style="background:radial-gradient(circle,rgba(28,107,71,.08) 0%,transparent 70%)"></div>
-
-        <!-- Content -->
-        <div class="relative z-10 text-center max-w-[700px] flex flex-col items-center">
-
-            <!-- Badge -->
-            <div class="reveal inline-flex items-center gap-[7px] px-[14px] py-[5px] rounded-full border mb-7 font-geist text-[12px] font-medium"
-                style="border-color:var(--border);background:var(--surface-2);color:var(--ink-muted)">
-                <span class="w-[6px] h-[6px] rounded-full animate-badge-pulse" style="background:var(--accent)"></span>
-                Available for new opportunities
-            </div>
-
-            <!-- Name -->
-            <h1 class="reveal delay-1 font-syne font-extrabold tracking-[-0.045em] leading-[0.95] mb-3 md:flex md:gap-4"
-                style="font-size:clamp(2.8rem,8vw,5rem);color:var(--ink)">
-                Saket<span style="color:var(--accent)"> Sourav</span>
-            </h1>
-
-            <!-- Role -->
-            <p class="reveal delay-2 font-mono text-[11px] font-medium tracking-[0.14em] uppercase mb-5"
-                style="color:var(--ink-faint)">
-                Fullstack Developer &nbsp;·&nbsp; Frontend Focus
-            </p>
-
-            <!-- Tagline -->
-            <p class="reveal delay-3 font-geist text-[17px] font-light leading-[1.65] mb-9 max-w-[440px]"
-                style="color:var(--ink-muted)">
-                I build fast, clean and user-focused web experiences - where every pixel and every millisecond counts.
-            </p>
-
-            <!-- CTAs -->
-            <div class="reveal delay-4 flex flex-wrap gap-3 justify-center">
-                <a href="#projects"
-                    class="inline-flex items-center gap-[7px] px-[22px] py-[10px] rounded-[9px] font-geist text-[13px] font-medium no-underline border border-transparent transition-all duration-200 hover:opacity-80 hover:-translate-y-0.5"
-                    style="background:var(--ink);color:var(--surface)">
-                    View Work
-                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="5" y1="12" x2="19" y2="12" />
-                        <polyline points="12 5 19 12 12 19" />
-                    </svg>
-                </a>
-                <a href="#contact"
-                    class="inline-flex items-center gap-[7px] px-[22px] py-[10px] rounded-[9px] font-geist text-[13px] font-medium no-underline border transition-all duration-200 hover:-translate-y-0.5"
-                    style="border-color:var(--border);color:var(--ink);background:transparent"
-                    onmouseover="this.style.borderColor='var(--border-2)';this.style.background='var(--surface-2)'"
-                    onmouseout="this.style.borderColor='var(--border)';this.style.background='transparent'">
-                    Get in touch
-                </a>
-            </div>
+    <button id="theme" aria-label="Toggle light theme"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button>
+    <a class="btn" href="#contact">Get in touch <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </nav>
+</header>
+<main>
+  <section id="hero" tabindex="-1">
+    <div class="intro">
+      <div>
+        <p class="role">Frontend-Focused Full-Stack Software Engineer</p>
+        <h1>Engineering digital products<br> that solve <em>real problems.</em></h1>
+        <p class="lead">I turn complex business requirements into intuitive, maintainable digital products — combining software engineering, product thinking and problem-solving.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore My Work <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+          <a class="btn" href="mailto:saketsourav3@gmail.com?subject=CV%20request">Request CV <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v14H2ZM2 6l10 7 10-7"/></svg></a>
+          <div class="social">
+            <a href="https://github.com/Knightsaket007" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 22v-4c-4 1-4-2-6-2m12 6v-4c0-1-.3-1.7-1-2 4-.5 7-2 7-7q0-2-2-4l-.2-3-4 1a12 12 0 0 0-6 0L5 2v3Q3 7 3 9c0 5 3 6.5 7 7-.7.3-1 1-1 2"/></svg></a>
+            <a href="https://www.linkedin.com/in/saket-sourav-755115285" aria-label="LinkedIn"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h18v18H3ZM7 10v7M7 7v.2M11 10v7m0-4a3 3 0 0 1 6 0v4"/></svg></a>
+          </div>
         </div>
+        <p class="available">Open to international roles · Remote or relocation</p>
+      </div>
 
-        <!-- Scroll cue -->
-        <div
-            class="scroll-cue reveal delay-5 absolute bottom-7 left-1/2 -translate-x-1/2 flex flex-col items-center gap-[5px]">
-            <span class="font-mono text-[9px] tracking-[0.1em] uppercase" style="color:var(--ink-faint)">Scroll</span>
-            <div class="w-px h-7" style="background:linear-gradient(to bottom,var(--ink-faint),transparent)"></div>
+    </div>
+    <div class="metrics">
+      <div><strong>2.5+</strong> years of experience</div>
+      <div><strong>10+</strong> real-world projects</div>
+      <div><strong>End-to-end</strong> product development</div>
+    </div>
+  </section>
+  <section id="projects">
+    <div class="project-head">
+      <h2>Selected work</h2>
+      <div class="filters" role="group" aria-label="Show projects" hidden>
+        <button aria-controls="professional" aria-pressed="true">Professional <span>13</span></button>
+        <button aria-controls="personal" aria-pressed="false">Personal <span>6</span></button>
+      </div>
+    </div>
+    <div id="professional" class="collection">
+      <h3 class="collection-title">Professional projects</h3>
+      <div class="work-index">
+        <span>Featured projects</span>
+        <a href="#clients">9 more client projects ↓</a>
+      </div>
+      <div class="grid">
+        <article id="sunrise">
+          <img class="cover" src="asset_webp/sunrise.webp" loading="lazy" alt="Sunrise Auto Sales public dealership website">
+          <div class="copy">
+            <small>Automotive · Veenus Mind Media</small>
+            <h3>Sunrise Auto Sales</h3>
+            <p>Vehicle inventory, website administration and CRM integration for a Canadian dealership.</p>
+            <a class="visit" href="https://sunriseautosales.ca/" aria-label="Visit site for Sunrise Auto Sales">Visit site ↗</a>
+            <details>
+              <summary>Case study<span class="sr"> for Sunrise Auto Sales</span></summary>
+              <h4>Business problem</h4>
+              <p>How can the dealership manage its public listings alongside its internal sales workflow?</p>
+              <h4>My contribution</h4>
+              <p>As part of the Veenus Mind Media team, I worked on vehicle inventory features, the website administration dashboard and CRM integration.</p>
+              <h4>Engineering challenge and solution</h4>
+              <p>The challenge was connecting the work of maintaining inventory to the information shown on the live site. I helped build the administration workflows for managing that content and integrated CRM functionality into dealership operations.</p>
+            </details>
+          </div>
+        </article>
+        <article id="crm">
+          <img class="cover" src="asset_webp/wolves.webp" loading="lazy" alt="Wolves International public property website, separate from the internal CRM">
+          <div class="copy">
+            <small>Wolves International · Public site shown</small>
+            <h3>Multi-Role CRM Platform</h3>
+            <p>Dashboards for admins, agents and employees. In user acceptance testing.</p>
+            <a class="visit" href="https://www.wolvesint.ae/" aria-label="Company site for Multi-Role CRM Platform">Company site ↗</a>
+            <details>
+              <summary>Case study<span class="sr"> for Multi-Role CRM Platform</span></summary>
+              <h4>Business problem</h4>
+              <p>How can three types of users work with shared records while keeping each dashboard relevant?</p>
+              <h4>My contribution</h4>
+              <p>I worked on role-specific dashboards and API-driven record management.</p>
+              <h4>Engineering challenge and solution</h4>
+              <p>The same information supports different tasks. I organised each interface around the role’s workflow and connected its data views and actions to the underlying APIs.</p>
+            </details>
+          </div>
+        </article>
+        <article id="orazio">
+          <img class="cover" src="asset_webp/orazio.webp" alt="Orazio travel booking homepage" loading="lazy">
+          <div class="copy">
+            <small>Travel · Client project</small>
+            <h3>Orazio</h3>
+            <p>Travel booking across flights, hotels, villas and curated holiday packages.</p>
+            <a class="direct" href="https://theorazio.com">Visit site ↗</a>
+          </div>
+        </article>
+        <article id="seats">
+
+          <div class="copy">
+            <small>Commercial application</small>
+            <h3>Interactive Flight Seat Map</h3>
+            <p>Dynamic cabin layouts and seat selection within a flight booking flow.</p>
+
+            <details>
+              <summary>Case study<span class="sr"> for Interactive Flight Seat Map</span></summary>
+              <h4>Business problem</h4>
+              <p>How can travellers choose seats when the cabin layout changes between flights?</p>
+              <h4>My contribution</h4>
+              <p>I worked on the interactive seat map and the selection flow within the booking process.</p>
+              <h4>Engineering challenge and solution</h4>
+              <p>A fixed seating chart would only describe one layout. I used flight data to determine the arrangement of seats and linked the visual selection state to the booking rules.</p>
+            </details>
+          </div>
+        </article>
+      </div>
+      <div id="clients">
+        <h3 class="subhead">Additional client work</h3>
+        <div class="gallery">
+        <a class="row" href="https://antiquewhite-penguin-859287.hostingersite.com/">
+          <img src="asset_webp/travelStory.webp" loading="lazy" alt="">
+          <b>Travel Story ↗</b>
+          <span>Travel packages and enquiries · In progress</span>
+        </a>
+        <a class="row" href="https://opentrip.co.in/">
+          <img src="asset_webp/opentrip.webp" loading="lazy" alt="">
+          <b>Opentrip ↗</b>
+          <span>Travel reservations and store</span>
+        </a>
+        <a class="row" href="https://thetravelarc.com/">
+          <img src="asset_webp/travelarc.webp" loading="lazy" alt="">
+          <b>Travelarc ↗</b>
+          <span>Travel reservations</span>
+        </a>
+        <a class="row" href="asset_webp/eurotrip.webp">
+          <img src="asset_webp/eurotrip.webp" loading="lazy" alt="">
+          <b>Eurotripps ↗</b>
+          <span>Flight and hotel booking · View screenshot</span>
+        </a>
+        <a class="row" href="https://vibesolutions.com/">
+          <img src="asset_webp/vibe.webp" loading="lazy" alt="">
+          <b>Vibe Solutions ↗</b>
+          <span>ERP and payroll management</span>
+        </a>
+        <a class="row" href="https://www.yatricabs.com/">
+          <img src="asset_webp/yatricab.webp" loading="lazy" alt="">
+          <b>Yatri Cabs ↗</b>
+          <span>Intercity rides for customers, vendors and admins</span>
+        </a>
+        <a class="row" href="https://bridgehousefreo.com.au/">
+          <img src="asset_webp/bridgeHouse.webp" loading="lazy" alt="">
+          <b>The Bridge House ↗</b>
+          <span>Restaurant reservations and gift cards</span>
+        </a>
+        <a class="row" href="asset_webp/villazio.webp">
+          <img src="asset_webp/villazio.webp" loading="lazy" alt="">
+          <b>The Villazio ↗</b>
+          <span>Villa booking with 3D views · View screenshot</span>
+        </a>
+        <a class="row" href="https://aerofy.travel">
+          <img src="asset_webp/aerofy.webp" loading="lazy" alt="">
+          <b>Aerofy ↗</b>
+          <span>Flights, hotels and holiday packages</span>
+        </a>
         </div>
-    </section>
-
-
-    <!-- ════════════════════════ ABOUT ════════════════════════ -->
-    <section id="about" class="relative z-10">
-        <div class="max-w-[1080px] mx-auto px-6 py-[68px]">
-            <div class="grid md:grid-cols-[1fr_1.6fr] gap-14 md:gap-[46px] items-start">
-
-                <!-- Left -->
-                <div class="reveal">
-                    <p class="eyebrow flex items-center gap-2 font-mono text-[10px] font-medium tracking-[0.12em] uppercase mb-1.5"
-                        style="color:var(--accent)">About</p>
-                    <h2 class="font-syne font-bold tracking-[-0.03em] leading-[1.15] mb-1.5"
-                        style="font-size:clamp(1.5rem,3.5vw,2rem);color:var(--ink)">
-                        Crafting interfaces that feel inevitable.
-                    </h2>
-                    <!-- Stats -->
-                    <div class="flex gap-3 mt-6 flex-wrap">
-                        <div class="flex-1 min-w-[84px] p-[14px_16px] rounded-xl border"
-                            style="border-color:var(--border);background:var(--surface-2)">
-                            <div class="font-syne font-extrabold text-[24px] tracking-[-0.06em] leading-none"
-                                style="color:var(--ink)">10+</div>
-                            <div class="font-geist text-[11px] font-normal mt-1" style="color:var(--ink-muted)">Projects
-                                shipped</div>
-                        </div>
-                        <div class="flex-1 min-w-[84px] p-[14px_16px] rounded-xl border"
-                            style="border-color:var(--border);background:var(--surface-2)">
-                            <div class="font-syne font-extrabold text-[24px] tracking-[-0.04em] leading-none"
-                                style="color:var(--ink)">2+</div>
-                            <div class="font-geist text-[11px] font-normal mt-1" style="color:var(--ink-muted)">Years
-                                building</div>
-                        </div>
-                        <div class="flex-1 min-w-[84px] p-[14px_16px] rounded-xl border"
-                            style="border-color:var(--border);background:var(--surface-2)">
-                            <div class="font-syne font-extrabold text-[24px] tracking-[-0.04em] leading-none"
-                                style="color:var(--ink)">5+</div>
-                            <div class="font-geist text-[11px] font-normal mt-1" style="color:var(--ink-muted)">
-                                Tech stack used
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right -->
-                <div class="reveal delay-2">
-                    <p class="font-syne font-medium text-[18px] tracking-[-0.02em] leading-[1.5] mb-3.5"
-                        style="color:var(--ink)">
-                        Frontend-first, full-stack in practice — I care deeply about the craft of building digital
-                        products that work beautifully.
-                    </p>
-                    <p class="font-geist text-[14px] font-light leading-[1.75] mb-3" style="color:var(--ink-muted)">
-                        My approach leans heavily into UI/UX thinking. Whitespace is intentional, interactions are
-                        considered, and performance is a feature — not an afterthought. I measure success in load times,
-                        Lighthouse scores, and whether a user smiles or squints.
-                    </p>
-                    <p class="font-geist text-[14px] font-light leading-[1.75]" style="color:var(--ink-muted)">
-                        Whether it's architecting a React application, fine-tuning a Tailwind layout, or optimising a
-                        Node.js API, I bring the same standard: clean code, maintainable structure, and an eye for
-                        details that separate good from great.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <hr class="max-w-[1080px] mx-auto border-t" style="border-color:var(--border)" />
-
-
-    <!-- ════════════════════════ SKILLS ════════════════════════ -->
-    <section id="skills" class="relative z-10">
-        <div class="max-w-[1080px] mx-auto px-6 py-[68px]">
-            <div class="reveal">
-                <p class="eyebrow flex items-center gap-2 font-mono text-[10px] font-medium tracking-[0.12em] uppercase mb-1.5"
-                    style="color:var(--accent)">Skills</p>
-                <h2 class="font-syne font-bold tracking-[-0.03em] leading-[1.15] mb-1"
-                    style="font-size:clamp(1.5rem,3.5vw,2rem);color:var(--ink)">What I work with.</h2>
-                <p class="font-geist text-[14px] font-light leading-[1.6]" style="color:var(--ink-muted)">A toolkit
-                    shaped by building real products for real users.</p>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 mt-9">
-
-                <!-- Language -->
-                <div class="reveal delay-1 p-[20px_22px] rounded-2xl border transition-all duration-300 hover:-translate-y-0.5"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)'"
-                    onmouseout="this.style.borderColor='var(--border)'">
-                    <p class="font-mono text-[10px] font-medium tracking-[0.1em] uppercase mb-3"
-                        style="color:var(--accent)">Languages</p>
-                    <div class="flex flex-wrap gap-1.5">
-                        <span class="pill-tag">JavaScript (ES6+)</span><span class="pill-tag">TypeScript</span><span
-                            class="pill-tag">Core Java</span><span class="pill-tag">Go (Basic)</span>
-                    </div>
-                </div>
-
-                <!-- Frontend -->
-                <div class="reveal delay-2 p-[20px_22px] rounded-2xl border transition-all duration-300 hover:-translate-y-0.5"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)'"
-                    onmouseout="this.style.borderColor='var(--border)'">
-                    <p class="font-mono text-[10px] font-medium tracking-[0.1em] uppercase mb-3"
-                        style="color:var(--accent)">Frontend</p>
-                    <div class="flex flex-wrap gap-1.5">
-                        <span class="pill-tag">React.js</span><span class="pill-tag">Next.js</span><span
-                            class="pill-tag">HTML5</span><span class="pill-tag">CSS3</span><span
-                            class="pill-tag">Tailwind CSS</span><span class="pill-tag">UI/UX</span>
-                    </div>
-                </div>
-
-                <!-- Backend -->
-                <div class="reveal delay-3 p-[20px_22px] rounded-2xl border transition-all duration-300 hover:-translate-y-0.5"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)'"
-                    onmouseout="this.style.borderColor='var(--border)'">
-                    <p class="font-mono text-[10px] font-medium tracking-[0.1em] uppercase mb-3"
-                        style="color:var(--accent)">Backend</p>
-                    <div class="flex flex-wrap gap-1.5">
-                        <span class="pill-tag">Node.js</span><span class="pill-tag">Express.js</span><span
-                            class="pill-tag">REST APIs</span><span class="pill-tag">Routing (Mux)</span>
-                    </div>
-                </div>
-
-                <!-- Database -->
-                <div class="reveal delay-1 p-[20px_22px] rounded-2xl border transition-all duration-300 hover:-translate-y-0.5"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)'"
-                    onmouseout="this.style.borderColor='var(--border)'">
-                    <p class="font-mono text-[10px] font-medium tracking-[0.1em] uppercase mb-3"
-                        style="color:var(--accent)">Database</p>
-                    <div class="flex flex-wrap gap-1.5">
-                        <span class="pill-tag">MongoDB</span><span class="pill-tag">MySQL</span><span
-                            class="pill-tag">Supabase</span>
-                    </div>
-                </div>
-
-                <!-- Tools -->
-                <div class="reveal delay-2 p-[20px_22px] rounded-2xl border transition-all duration-300 hover:-translate-y-0.5 sm:col-span-2"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)'"
-                    onmouseout="this.style.borderColor='var(--border)'">
-                    <p class="font-mono text-[10px] font-medium tracking-[0.1em] uppercase mb-3"
-                        style="color:var(--accent)">Tools & Practices</p>
-                    <div class="flex flex-wrap gap-1.5">
-                        <span class="pill-tag">GitHub</span><span class="pill-tag">Jira</span><span
-                            class="pill-tag">Figma</span><span class="pill-tag">Netlify</span><span
-                            class="pill-tag">Performance Optimization</span><span class="pill-tag">CI/CD</span><span
-                            class="pill-tag">Responsive Design</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Pill tag reusable style -->
-    <style>
-        .pill-tag {
-            padding: 3px 10px;
-            border-radius: 9999px;
-            border: 1px solid var(--border);
-            font-family: 'Geist', sans-serif;
-            font-size: 0.72rem;
-            font-weight: 400;
-            color: var(--ink-muted);
-            background: var(--surface);
-            white-space: nowrap;
-            transition: border-color .2s, color .2s, background .2s;
-            cursor: default;
-        }
-
-        .pill-tag:hover {
-            border-color: var(--accent);
-            color: var(--accent);
-            background: var(--accent-soft);
-        }
-    </style>
-
-    <hr class="max-w-[1080px] mx-auto border-t" style="border-color:var(--border)" />
-
-
-    <!-- ════════════════════════ PROJECTS ════════════════════════ -->
-    <section id="projects" class="relative z-10">
-        <div class="max-w-[1080px] mx-auto px-6 py-[68px]">
-
-            <div class="reveal">
-                <p class="eyebrow flex items-center gap-2 font-mono text-[10px] font-medium tracking-[0.12em] uppercase mb-1.5"
-                    style="color:var(--accent)">Projects</p>
-                <h2 class="font-syne font-bold tracking-[-0.03em] leading-[1.15] mb-1"
-                    style="font-size:clamp(1.5rem,3.5vw,2rem);color:var(--ink)">Things I've built.</h2>
-                <p class="font-geist text-[14px] font-light leading-[1.6]" style="color:var(--ink-muted)">From booking
-                    platforms to developer tools — shipped with care.</p>
-            </div>
-
-            <!-- Client Work label -->
-            <div class="reveal flex items-center gap-2.5 mt-11 mb-4">
-                <div class="w-5 h-px" style="background:var(--border-2)"></div>
-                <span class="font-mono text-[10px] font-medium tracking-[0.1em] uppercase"
-                    style="color:var(--ink-faint)">Client Work</span>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-
-                <!-- Travel Story -->
-                <div class="pcard reveal rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)';this.style.boxShadow='0 16px 48px rgba(0,0,0,.07)'"
-                    onmouseout="this.style.borderColor='var(--border)';this.style.boxShadow='none'">
-                    <div class="relative aspect-video overflow-hidden" style="background:var(--surface-3)">
-                        <img src="./asset_webp/travelStory.webp" alt="Travel Story" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                        <span
-                            class="absolute top-2.5 left-2.5 font-mono text-[9px] font-medium tracking-[0.06em] px-2 py-[3px] rounded-full text-white backdrop-blur-sm"
-                            style="background:rgba(28,107,71,.9)">In Progress</span>
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">Travel Story</h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">Travel package booking & enquiry platform with a rich
-                            catalogue and classic Indian aesthetic.</p>
-                        <a href="https://antiquewhite-penguin-859287.hostingersite.com/" target="_blank"
-                            class="proj-btn-accent">Visit Site ↗</a>
-                    </div>
-                </div>
-
-                <!-- Orazio -->
-                <div class="pcard reveal delay-1 rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)';this.style.boxShadow='0 16px 48px rgba(0,0,0,.07)'"
-                    onmouseout="this.style.borderColor='var(--border)';this.style.boxShadow='none'">
-                    <div class="relative aspect-video overflow-hidden" style="background:var(--surface-3)">
-                        <img src="./asset_webp/orazio.webp" alt="Orazio" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">Orazio</h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">Full-scale travel booking covering flights, hotels, villas,
-                            and curated holiday packages.</p>
-                        <a href="https://theorazio.com" target="_blank" class="proj-btn-accent">Visit Site ↗</a>
-                    </div>
-                </div>
-
-
-                <!-- Opentrip UAT -->
-                <div class="pcard reveal delay-2 rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)'"
-                    onmouseout="this.style.borderColor='var(--border)'">
-                    <div class="aspect-video flex items-center justify-center" style="background:var(--surface-3)">
-                        <img src="./asset_webp/opentrip.webp" alt="Vibe Solutions" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">
-                            Opentrip
-                        </h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">Full travel booking system on for client(Flight booking,
-                            Hotel Booking, Packages, Store)</p>
-                        <a href="https://opentrip.co.in/" target="_blank" class="proj-btn-accent">Visit Site ↗</a>
-                    </div>
-                </div>
-
-                <!-- Travelarc -->
-                <div class="pcard reveal delay-2 rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)';this.style.boxShadow='0 16px 48px rgba(0,0,0,.07)'"
-                    onmouseout="this.style.borderColor='var(--border)';this.style.boxShadow='none'">
-                    <div class="relative aspect-video overflow-hidden" style="background:var(--surface-3)">
-                        <img src="./asset_webp/travelarc.webp" alt="Travelarc" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">Travelarc</h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">Dark-themed travel reservation system optimised for speed and
-                            a premium booking experience.</p>
-                        <a href="https://thetravelarc.com/" target="_blank" class="proj-btn-accent">Visit Site ↗</a>
-                    </div>
-                </div>
-
-                <!-- Eurotripps -->
-                <div class="pcard reveal rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)';this.style.boxShadow='0 16px 48px rgba(0,0,0,.07)'"
-                    onmouseout="this.style.borderColor='var(--border)';this.style.boxShadow='none'">
-                    <div class="relative aspect-video overflow-hidden" style="background:var(--surface-3)">
-                        <img src="./asset_webp/eurotrip.webp" alt="Eurotripps" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">Eurotripps</h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">Sky-blue themed flight & hotel booking platform with a
-                            conversion-focused modern UI.</p>
-                        <a href="https://eurotripps.com/" target="_blank" class="proj-btn-accent">Visit Site ↗</a>
-                    </div>
-                </div>
-
-                <!-- Vibe Solutions -->
-                <div class="pcard reveal delay-1 rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)';this.style.boxShadow='0 16px 48px rgba(0,0,0,.07)'"
-                    onmouseout="this.style.borderColor='var(--border)';this.style.boxShadow='none'">
-                    <div class="relative aspect-video overflow-hidden" style="background:var(--surface-3)">
-                        <img src="./asset_webp/vibe.webp" alt="Vibe Solutions" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">Vibe Solutions</h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">Enterprise ERP & HR payroll management system built for
-                            operational clarity across departments.</p>
-                        <a href="https://vibesolutions.com/" target="_blank" class="proj-btn-accent">Visit Site ↗</a>
-                    </div>
-                </div>
-
-                <!-- Yatri Cab -->
-                <div class="pcard reveal delay-2 rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)'"
-                    onmouseout="this.style.borderColor='var(--border)'">
-                    <div class="aspect-video flex items-center justify-center" style="background:var(--surface-3)">
-                        <img src="./asset_webp/yatricab.webp" alt="Vibe Solutions" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">
-                            Yatri Cabs
-                        </h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">One Way Intercity Cab Service Provider(User, vendor and
-                            Admin) </p>
-                        <a href="https://www.yatricabs.com/" target="_blank" class="proj-btn-accent">Visit Site ↗</a>
-                    </div>
-                </div>
-
-                <!-- Bridge house -->
-                <div class="pcard reveal delay-2 rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)'"
-                    onmouseout="this.style.borderColor='var(--border)'">
-                    <div class="aspect-video flex items-center justify-center" style="background:var(--surface-3)">
-                        <img src="./asset_webp/bridgeHouse.webp" alt="Vibe Solutions" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">
-                            The Bridge House
-                        </h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">Modern Website for Restaurant and Bar for Booking and Gift
-                            Card
-                            <span class="font-semibold text-[11px] font-normal text-green-500 "> (6K+ monthly active
-                                users) </span>
-                        </p>
-                        <a href="https://bridgehousefreo.com.au/" target="_blank" class="proj-btn-accent">Visit Site
-                            ↗</a>
-                    </div>
-                </div>
-
-                <!-- The Villazio -->
-                <div class="pcard reveal delay-2 rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)'"
-                    onmouseout="this.style.borderColor='var(--border)'">
-                    <div class="aspect-video flex items-center justify-center" style="background:var(--surface-3)">
-                        <img src="./asset_webp/villazio.webp" alt="Vibe Solutions" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">
-                            The Villazio
-                        </h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)"> A modern luxury villa booking platform with immersive 3D
-                            visualizations, designed to help users explore, compare, and reserve premium properties
-                            effortlessly.</p>
-                        <a href="https://thevillazio.com/" target="_blank" class="proj-btn-accent">Visit Site ↗</a>
-                    </div>
-                </div>
-
-                <!-- aerofy -->
-                <div class="pcard reveal delay-1 rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)';this.style.boxShadow='0 16px 48px rgba(0,0,0,.07)'"
-                    onmouseout="this.style.borderColor='var(--border)';this.style.boxShadow='none'">
-                    <div class="relative aspect-video overflow-hidden" style="background:var(--surface-3)">
-                        <img src="./asset_webp/aerofy.webp" alt="Aerofy" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">Aerofy</h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">Full-scale travel booking covering flights, hotels, villas,
-                            and curated holiday packages.</p>
-                        <a href="https://aerofy.travel" target="_blank" class="proj-btn-accent">Visit Site ↗</a>
-                    </div>
-                </div>
-
-                <!-- Wolves CRM -->
-                <div class="pcard reveal delay-1 sm:col-span-2 rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)'"
-                    onmouseout="this.style.borderColor='var(--border)'">
-                    <div class="aspect-video flex items-center justify-center" style="background:var(--surface-3)">
-                        <img src="./asset_webp/wolve.webp" alt="Vibe Solutions" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">
-                            Wolves International CRM <span class="font-mono text-[10px] font-normal"
-                                style="color:var(--ink-faint)">UAT</span>
-                        </h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">Multi-role CRM with distinct admin, employee, and agent
-                            dashboards for internal operations management at scale.</p>
-                        <a href="https://www.wolvesint.ae/" target="_blank" class="proj-btn-accent">Visit Website ↗</a>
-                        <a href="http://45.120.138.200/" target="_blank" class="proj-btn-ghost ml-2">CRM UAT Link ↗</a>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Personal Projects label -->
-            <div class="reveal flex items-center gap-2.5 mt-11 mb-4">
-                <div class="w-5 h-px" style="background:var(--border-2)"></div>
-                <span class="font-mono text-[10px] font-medium tracking-[0.1em] uppercase"
-                    style="color:var(--ink-faint)">Personal Projects</span>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-
-                <!-- Backdrop Master -->
-                <div class="pcard reveal rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)';this.style.boxShadow='0 16px 48px rgba(0,0,0,.07)'"
-                    onmouseout="this.style.borderColor='var(--border)';this.style.boxShadow='none'">
-                    <div class="relative aspect-video overflow-hidden" style="background:var(--surface-3)">
-                        <img src="./asset_webp/backdropMaster.webp" alt="Backdrop Master" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">Backdrop Master or Picfer</h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">Browser-based image editor with a precise "text behind image"
-                            effect and drag-and-drop canvas tools.</p>
-                        <a href="https://backdrop-master-07.vercel.app/" target="_blank" class="proj-btn-accent">Visit
-                            Website ↗</a>
-                    </div>
-                </div>
-
-                <!-- FlexFlow CSS -->
-                <div class="pcard reveal delay-1 rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)';this.style.boxShadow='0 16px 48px rgba(0,0,0,.07)'"
-                    onmouseout="this.style.borderColor='var(--border)';this.style.boxShadow='none'">
-                    <div class="relative aspect-video overflow-hidden" style="background:var(--surface-3)">
-                        <img src="./asset_webp/flexflow.webp" alt="FlexFlow CSS" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">FlexFlow CSS</h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">Developer-friendly CSS utility framework with pre-built
-                            components and an interactive playground.</p>
-                        <a href="https://flexflow-css.netlify.app/" target="_blank" class="proj-btn-accent">Visit
-                            Website ↗</a>
-                    </div>
-                </div>
-
-                <!-- Juspay Dashboard -->
-                <div class="pcard reveal delay-2 rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)';this.style.boxShadow='0 16px 48px rgba(0,0,0,.07)'"
-                    onmouseout="this.style.borderColor='var(--border)';this.style.boxShadow='none'">
-                    <div class="relative aspect-video overflow-hidden" style="background:var(--surface-3)">
-                        <img src="./asset_webp/dashboardUi.webp" alt="Juspay Dashboard" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">Dashboard UI</h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">Clean analytics dashboard UI prototype in React + Vite
-                            focused on data-dense, readable layouts.</p>
-                        <a href="https://juspay-ui-dashboard.vercel.app" target="_blank" class="proj-btn-accent">Live
-                            Demo ↗</a>
-                    </div>
-                </div>
-
-                <!-- Fylam -->
-                <div class="pcard reveal rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)'"
-                    onmouseout="this.style.borderColor='var(--border)'">
-                    <div class="aspect-video flex items-center justify-center" style="background:var(--surface-3)">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
-                            style="color:var(--ink-faint)">
-                            <path
-                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                        </svg>
-                        <span
-                            class="absolute top-2.5 left-2.5 font-mono text-[9px] font-medium tracking-[0.06em] px-2 py-[3px] rounded-full text-white backdrop-blur-sm"
-                            style="background:rgba(28,107,71,.9)">In Progress</span>
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">Fylam</h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">AI-powered document generation & editor studio — create,
-                            prompt, and refine structured documents end to end.</p>
-                        <a href="https://github.com/Knightsaket007/Fylam" target="_blank" class="proj-btn-accent">GitHub
-                            ↗</a>
-                    </div>
-                </div>
-
-                <!-- 3d Glob -->
-                <div class="pcard reveal rounded-2xl border overflow-hidden transition-all duration-300 hover:-translate-y-1"
-                    style="border-color:var(--border);background:var(--surface-2)"
-                    onmouseover="this.style.borderColor='var(--border-2)'"
-                    onmouseout="this.style.borderColor='var(--border)'">
-                    <div class="relative aspect-video overflow-hidden" style="background:var(--surface-3)">
-                        <img src="./asset_webp/globe.webp" alt="Juspay Dashboard" loading="lazy"
-                            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105 block" />
-                    </div>
-                    <div class="p-[18px_20px_20px]">
-                        <h3 class="font-syne font-semibold text-[15px] tracking-[-0.02em] mb-1.5"
-                            style="color:var(--ink)">3D Globe</h3>
-                        <p class="font-geist text-[12.5px] font-light leading-[1.65] mb-3.5"
-                            style="color:var(--ink-muted)">Interactive 3D globe, Zoom and rotate functionality,
-                            Customizable markers and labels (WebGL (via Three.js))</p>
-                        <a href="https://glob3d.netlify.app/" target="_blank" class="proj-btn-accent">Visit Website
-                            ↗</a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Project button styles -->
-    <style>
-        .proj-btn-accent {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            font-family: 'Geist', sans-serif;
-            font-size: .74rem;
-            font-weight: 500;
-            color: var(--accent);
-            text-decoration: none;
-            border: 1px solid var(--accent-dim);
-            background: var(--accent-soft);
-            padding: 5px 12px;
-            border-radius: 7px;
-            transition: background .2s, border-color .2s;
-        }
-
-        .proj-btn-accent:hover {
-            background: var(--accent-dim);
-            border-color: var(--accent);
-        }
-
-        .proj-btn-ghost {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            font-family: 'Geist', sans-serif;
-            font-size: .74rem;
-            font-weight: 500;
-            color: var(--ink-muted);
-            text-decoration: none;
-            border: 1px solid var(--border);
-            background: transparent;
-            padding: 5px 12px;
-            border-radius: 7px;
-            transition: border-color .2s, color .2s, background .2s;
-        }
-
-        .proj-btn-ghost:hover {
-            border-color: var(--border-2);
-            color: var(--ink);
-            background: var(--surface-3);
-        }
-    </style>
-
-    <hr class="max-w-[1080px] mx-auto border-t" style="border-color:var(--border)" />
-
-
-    <!-- ════════════════════════ EXPERIENCE ════════════════════════ -->
-    <section id="experience" class="relative z-10">
-        <div class="max-w-[1080px] mx-auto px-6 py-[68px]">
-            <div class="reveal">
-                <p class="eyebrow flex items-center gap-2 font-mono text-[10px] font-medium tracking-[0.12em] uppercase mb-1.5"
-                    style="color:var(--accent)">Experience</p>
-                <h2 class="font-syne font-bold tracking-[-0.03em] leading-[1.15]"
-                    style="font-size:clamp(1.5rem,3.5vw,2rem);color:var(--ink)">Where I've worked.</h2>
-            </div>
-
-            <div class="flex flex-col mt-9">
-
-                <!-- Row -->
-                <div class="grid grid-cols-[auto_1fr] gap-x-[22px] reveal delay-1">
-                    <div class="flex flex-col items-center pt-0.5">
-                        <div class="w-[10px] h-[10px] rounded-full border-2 mt-0.5 shrink-0 relative z-10"
-                            style="border-color:var(--accent);background:var(--surface)"></div>
-                        <div class="w-px flex-1 my-1.5 min-h-9" style="background:var(--border)"></div>
-                    </div>
-                    <div class="pb-8">
-                        <div class="flex flex-wrap items-start justify-between gap-3 mb-2">
-                            <span class="font-syne font-semibold text-[15px] tracking-[-0.02em]"
-                                style="color:var(--ink)">Veenus Mind Media — Fullstack Web Developer (Frontend
-                                Focused)</span>
-                            <span class="font-mono text-[10px] pt-0.5" style="color:var(--ink-faint)"> Nov 2024 –
-                                Present</span>
-                        </div>
-                        <p class="font-geist text-[13px] font-light leading-[1.7]" style="color:var(--ink-muted)">
-                            • Development in hotel, flight booking domain and CRM software for internal client
-                            management.<br />
-                            • Developed reusable UI components, advanced search, and pagination features, increasing
-                            efficiency by 40%.<br />
-                            • React: Experience with reusable components, hooks, state management, and optimizing UI
-                            performance.<br />
-                            • Experience in debugging server issues, authentication, and deployments.<br />
-                            • Built and optimized REST APIs in Node.js Express.
-                        </p>
-                    </div>
-                </div>
-
-
-
-                <div class="grid grid-cols-[auto_1fr] gap-x-[22px] reveal delay-3">
-                    <div class="flex flex-col items-center pt-0.5">
-                        <div class="w-[10px] h-[10px] rounded-full border-2 mt-0.5 shrink-0 relative z-10"
-                            style="border-color:var(--accent);background:var(--surface)"></div>
-                        <!-- no line for last item -->
-                    </div>
-                    <div class="pb-2">
-                        <div class="flex flex-wrap items-start justify-between gap-3 mb-2">
-                            <span class="font-syne font-semibold text-[15px] tracking-[-0.02em]"
-                                style="color:var(--ink)">Ride Evee — Frontend Developer</span>
-                            <span class="font-mono text-[10px] pt-0.5" style="color:var(--ink-faint)">June 2024 – Nov
-                                2024</span>
-                        </div>
-                        <p class="font-geist text-[13px] font-light leading-[1.7]" style="color:var(--ink-muted)">
-                            • Designed and developed responsive UIs in React.js and Next.js, improving performance and
-                            reducing average page load time by ~21%. <br />
-                            • Delivered multiple production-ready Next.js modules, improving navigation and reducing
-                            user drop-off by ~10%.<br />
-                            • Integrated dynamic API-driven components, reducing manual data entry workload by 25%.<br />
-                            • Refactored legacy CSS into modular architecture, improving maintainability and reducing
-                            CSS file size by ~15%. <br />
-                            • Collaborated with cross-functional teams using Figma, REST APIs, and Git to deliver 8+ new
-                            features and
-                            resolve 15+ UI/UX issues.<br />
-                            • Implemented reusable component architecture, reducing development time for similar modules
-                            by ~25%.<br />
-                        </p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <hr class="max-w-[1080px] mx-auto border-t" style="border-color:var(--border)" />
-
-
-    <!-- ════════════════════════ CONTACT ════════════════════════ -->
-    <section id="contact" class="relative z-10">
-        <div class="max-w-[1080px] mx-auto px-6 py-[68px]">
-            <div class="grid md:grid-cols-[1fr_1.4fr] gap-14 md:gap-[56px] items-start">
-
-                <!-- Left -->
-                <div class="reveal">
-                    <p class="eyebrow flex items-center gap-2 font-mono text-[10px] font-medium tracking-[0.12em] uppercase mb-1.5"
-                        style="color:var(--accent)">Contact</p>
-                    <h2 class="font-syne font-extrabold tracking-[-0.04em] leading-[1.1] mb-3.5"
-                        style="font-size:clamp(1.75rem,5vw,2.75rem);color:var(--ink)">
-                        Let's build<br>something<br><span style="color:var(--accent)">great.</span>
-                    </h2>
-                    <p class="font-geist text-[14px] font-light leading-[1.6] max-w-[230px]"
-                        style="color:var(--ink-muted)">Open to freelance projects, full-time roles, and interesting
-                        conversations.</p>
-                </div>
-
-                <!-- Right – contact chips -->
-                <div class="reveal delay-2 flex flex-col gap-2.5">
-
-                    <a href="mailto:saketsourav3@gmail.com"
-                        class="contact-chip flex items-center gap-3.5 p-[13px_16px] rounded-xl border no-underline transition-all duration-200"
-                        style="border-color:var(--border);background:var(--surface-2);color:var(--ink)"
-                        onmouseover="this.style.borderColor='var(--border-2)';this.style.background='var(--surface-3)';this.style.transform='translateX(4px)'"
-                        onmouseout="this.style.borderColor='var(--border)';this.style.background='var(--surface-2)';this.style.transform='translateX(0)'">
-                        <div class="w-8 h-8 rounded-lg border flex items-center justify-center shrink-0"
-                            style="background:var(--surface-3);border-color:var(--border);color:var(--ink-muted)">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                                <polyline points="22,6 12,13 2,6" />
-                            </svg>
-                        </div>
-                        <div>
-                            <div class="font-geist text-[11px] font-normal" style="color:var(--ink-muted)">Email</div>
-                            <div class="font-geist text-[13.5px] font-medium" style="color:var(--ink)">
-                                saketsourav3@gmail.com</div>
-                        </div>
-                    </a>
-
-                    <a href="tel:+918427258749"
-                        class="contact-chip flex items-center gap-3.5 p-[13px_16px] rounded-xl border no-underline transition-all duration-200"
-                        style="border-color:var(--border);background:var(--surface-2);color:var(--ink)"
-                        onmouseover="this.style.borderColor='var(--border-2)';this.style.background='var(--surface-3)';this.style.transform='translateX(4px)'"
-                        onmouseout="this.style.borderColor='var(--border)';this.style.background='var(--surface-2)';this.style.transform='translateX(0)'">
-                        <div class="w-8 h-8 rounded-lg border flex items-center justify-center shrink-0"
-                            style="background:var(--surface-3);border-color:var(--border);color:var(--ink-muted)">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path
-                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.4a16 16 0 0 0 6.29 6.29l.89-.89a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
-                            </svg>
-                        </div>
-                        <div>
-                            <div class="font-geist text-[11px] font-normal" style="color:var(--ink-muted)">Phone</div>
-                            <div class="font-geist text-[13.5px] font-medium" style="color:var(--ink)">+91 8427258749
-                            </div>
-                        </div>
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/saket-sourav-755115285" target="_blank"
-                        class="contact-chip flex items-center gap-3.5 p-[13px_16px] rounded-xl border no-underline transition-all duration-200"
-                        style="border-color:var(--border);background:var(--surface-2);color:var(--ink)"
-                        onmouseover="this.style.borderColor='var(--border-2)';this.style.background='var(--surface-3)';this.style.transform='translateX(4px)'"
-                        onmouseout="this.style.borderColor='var(--border)';this.style.background='var(--surface-2)';this.style.transform='translateX(0)'">
-                        <div class="w-8 h-8 rounded-lg border flex items-center justify-center shrink-0"
-                            style="background:var(--surface-3);border-color:var(--border);color:var(--ink-muted)">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path
-                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                                <rect x="2" y="9" width="4" height="12" />
-                                <circle cx="4" cy="4" r="2" />
-                            </svg>
-                        </div>
-                        <div>
-                            <div class="font-geist text-[11px] font-normal" style="color:var(--ink-muted)">LinkedIn
-                            </div>
-                            <div class="font-geist text-[13.5px] font-medium" style="color:var(--ink)">
-                                saket-sourav-755115285</div>
-                        </div>
-                    </a>
-
-                    <a href="https://github.com/Knightsaket007" target="_blank"
-                        class="contact-chip flex items-center gap-3.5 p-[13px_16px] rounded-xl border no-underline transition-all duration-200"
-                        style="border-color:var(--border);background:var(--surface-2);color:var(--ink)"
-                        onmouseover="this.style.borderColor='var(--border-2)';this.style.background='var(--surface-3)';this.style.transform='translateX(4px)'"
-                        onmouseout="this.style.borderColor='var(--border)';this.style.background='var(--surface-2)';this.style.transform='translateX(0)'">
-                        <div class="w-8 h-8 rounded-lg border flex items-center justify-center shrink-0"
-                            style="background:var(--surface-3);border-color:var(--border);color:var(--ink-muted)">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path
-                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                            </svg>
-                        </div>
-                        <div>
-                            <div class="font-geist text-[11px] font-normal" style="color:var(--ink-muted)">GitHub</div>
-                            <div class="font-geist text-[13.5px] font-medium" style="color:var(--ink)">Knightsaket007
-                            </div>
-                        </div>
-                    </a>
-
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- ════════════════════════ FOOTER ════════════════════════ -->
-    <footer class="border-t px-6 py-7" style="border-color:var(--border)">
-        <div class="max-w-[1080px] mx-auto flex flex-wrap items-center justify-between gap-3">
-            <span class="font-syne font-bold text-[14px] tracking-[-0.02em]" style="color:var(--ink-muted)">Saket
-                Sourav</span>
-            <span class="font-mono text-[10px] tracking-[0.06em]" style="color:var(--ink-faint)">© 2026 · DESIGNED &
-                BUILT WITH PRECISION</span>
-        </div>
-    </footer>
-
-
-    <script>
-        // THEME
-        const html = document.documentElement;
-        function applyTheme(dark) {
-            html.classList.toggle('dark', dark);
-            document.getElementById('icon-sun').style.display = dark ? 'block' : 'none';
-            document.getElementById('icon-moon').style.display = dark ? 'none' : 'block';
-            localStorage.setItem('theme', dark ? 'dark' : 'light');
-        }
-        const saved = localStorage.getItem('theme');
-        applyTheme(saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches));
-        document.getElementById('theme-toggle').addEventListener('click', () => applyTheme(!html.classList.contains('dark')));
-
-        // MOBILE MENU
-        const mm = document.getElementById('mobile-menu');
-        document.getElementById('hamburger').addEventListener('click', () => mm.classList.add('open'));
-        document.getElementById('close-menu').addEventListener('click', () => mm.classList.remove('open'));
-        mm.querySelectorAll('.nav-link').forEach(l => l.addEventListener('click', () => mm.classList.remove('open')));
-
-        // SCROLL REVEAL
-        const io = new IntersectionObserver(entries => {
-            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
-        }, { threshold: 0.1, rootMargin: '0px 0px -32px 0px' });
-        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-        // Hero on load
-        window.addEventListener('load', () => {
-            setTimeout(() => {
-                document.querySelectorAll('#hero .reveal').forEach((el, i) => {
-                    setTimeout(() => el.classList.add('is-visible'), i * 90);
-                });
-            }, 80);
-        });
-
-        // SMOOTH SCROLL
-        document.querySelectorAll('a[href^="#"]').forEach(a => {
-            a.addEventListener('click', e => {
-                const t = document.querySelector(a.getAttribute('href'));
-                if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
-            });
-        });
-    </script>
+      </div>
+    </div>
+    <div id="personal" class="collection">
+      <h3 class="collection-title">Personal projects</h3>
+      <div class="grid">
+        <article id="booknevo">
+          <img class="cover" src="asset_webp/booknevo.webp" loading="lazy" alt="BookNevo public pre-launch page">
+          <div class="copy">
+            <small>Independent SaaS · Pre-launch</small>
+            <h3>BookNevo</h3>
+            <p>Restaurant availability rules, reservations and embedded online booking.</p>
+            <a class="visit" href="https://booknevo.com/" aria-label="Visit site for BookNevo">Visit site ↗</a>
+            <details>
+              <summary>Case study<span class="sr"> for BookNevo</span></summary>
+              <h4>Business problem</h4>
+              <p>How can a restaurant offer online booking without asking staff to manage a separate set of availability rules?</p>
+              <h4>My contribution</h4>
+              <p>I’m developing BookNevo end to end, from defining the reservation rules to building the staff workflow and embeddable booking interface.</p>
+              <h4>Engineering challenge and solution</h4>
+              <p>The key constraint is consistency. The times a guest can select on a restaurant’s website need to reflect the availability the team manages in BookNevo. I use those rules to drive the booking choices in the embed.</p>
+            </details>
+          </div>
+        </article>
+        <article id="picfer">
+          <img class="cover" src="asset_webp/backdropMaster.webp" loading="lazy" alt="Backdrop Master composition gallery">
+          <div class="copy">
+            <small>AI image editor</small>
+            <h3>Backdrop Master / Picfer</h3>
+            <p>Layered canvas editing, background removal and autosave.</p>
+            <a class="visit" href="https://backdrop-master-07.vercel.app/" aria-label="Visit site for Backdrop Master / Picfer">Visit site ↗</a>
+            <details>
+              <summary>Case study<span class="sr"> for Backdrop Master / Picfer</span></summary>
+              <h4>Business problem</h4>
+              <p>How can someone build a layered composition and come back later to keep editing it?</p>
+              <h4>My contribution</h4>
+              <p>I built drag-and-drop canvas tools, integrated background removal and added authentication and asset management.</p>
+              <h4>Engineering challenge and solution</h4>
+              <p>A flattened image loses the position and order of its layers. I used persistent editing state and autosave so the composition stays editable, with API integrations for working with assets.</p>
+            </details>
+          </div>
+        </article>
+        <article id="globe">
+          <img class="cover" src="asset_webp/globe.webp" loading="lazy" alt="Interactive globe against a star field">
+          <div class="copy">
+            <small>Three.js · WebGL</small>
+            <h3>Interactive 3D Globe</h3>
+            <p>Explore locations with zoom, rotation and custom markers.</p>
+            <a class="visit" href="https://glob3d.netlify.app/" aria-label="Visit site for Interactive 3D Globe">Visit site ↗</a>
+            <details>
+              <summary>Case study<span class="sr"> for Interactive 3D Globe</span></summary>
+              <h4>Business problem</h4>
+              <p>How can someone explore geographic points from a global view down to a single location?</p>
+              <h4>My contribution</h4>
+              <p>I built the globe with Three.js and WebGL, including zoom and rotation controls.</p>
+              <h4>Engineering challenge and solution</h4>
+              <p>A location needs to stay associated with its point on the globe as the view changes. I combined customisable markers and labels with navigation around the sphere.</p>
+            </details>
+          </div>
+        </article>
+      </div>
+      <h3 class="subhead">Tools and experiments</h3>
+      <div class="gallery">
+        <a class="row" href="https://flexflow-css.netlify.app/">
+          <img src="asset_webp/flexflow.webp" loading="lazy" alt="">
+          <b>FlexFlow CSS ↗</b>
+          <span>Utility framework with components and an interactive playground</span>
+        </a>
+        <a class="row" href="https://github.com/Knightsaket007/Fylam">
+          <img src="asset_webp/fylam.webp" loading="lazy" alt="">
+          <b>Fylam · GitHub ↗</b>
+          <span>Personal AI prototype for document analysis, generation and editing</span>
+        </a>
+        <a class="row" href="https://juspay-ui-dashboard.vercel.app">
+          <img src="asset_webp/dashboardUi.webp" loading="lazy" alt="">
+          <b>Dashboard UI ↗</b>
+          <span>Analytics interface prototype built with React and Vite</span>
+        </a>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="split">
+    <div><p class="label">About me</p><h2>Engineering with a business-first mindset.</h2></div>
+    <div>
+      <p>I’m Saket, a frontend-focused full-stack engineer. In 2.5 years I’ve worked on 10+ projects, from booking platforms and CRM systems to my own reservation SaaS.</p>
+      <p>I start with the decisions people need to make. Which seats can a traveller select? What should an agent see when opening a record? Those answers shape the interface and the business rules behind it.</p>
+      <p>I take features from the first conversation through implementation, learning new tools when the problem calls for them.</p>
+    </div>
+  </section>
+  <section id="experience" class="split">
+    <div><p class="label">Career</p><h2>Experience</h2></div>
+    <div class="timeline">
+      <div>
+        <div class="job"><h3>Veenus Mind Media</h3><small><time datetime="2024-11">November 2024</time> – Present</small></div>
+        <b>Full-Stack Web Developer</b>
+        <p>I develop hotel and flight booking features and CRM workflows. My work includes reusable React components, advanced search and pagination, and building and optimising REST APIs with Node.js and Express.</p>
+        <p>I also troubleshoot authentication, server and deployment issues.</p>
+      </div>
+      <div>
+        <div class="job"><h3>Ride Evee</h3><small><time datetime="2024-06">June 2024</time> – <time datetime="2024-11">November 2024</time></small></div>
+        <b>Frontend Developer</b>
+        <p>I built responsive React and Next.js modules and connected forms to APIs to reduce manual entry. I worked with the team to deliver 8+ features and resolve 15+ UI and usability issues.</p>
+        <p>I refactored legacy CSS into modules and built reusable components. Average page load time fell by about 21%.</p>
+      </div>
+    </div>
+  </section>
+  <section id="skills" class="split">
+    <div><p class="label">Toolkit</p><h2>Technical skills</h2></div>
+    <dl>
+      <dt>Frontend engineering</dt>
+      <dd>React.js, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS</dd>
+      <dt>Backend and integrations</dt>
+      <dd>Node.js, Express.js, REST APIs, third-party APIs, authentication, business logic</dd>
+      <dt>Databases</dt>
+      <dd>PostgreSQL (Supabase), MongoDB, MySQL (basic)</dd>
+      <dt>Development tools</dt>
+      <dd>Git, GitHub, Docker (local development), Vercel, Netlify, Jira</dd>
+      <dt>Engineering capabilities</dt>
+      <dd>Reusable components, responsive applications, performance optimisation, debugging, API-driven workflows and product development</dd>
+    </dl>
+  </section>
+  <section id="contact">
+    <div>
+      <p class="available">Open to opportunities</p>
+      <h2>Get in touch</h2>
+      <p>I’m available for full-time roles and freelance projects worldwide, including remote work and relocation.</p>
+    </div>
+    <div class="contacts">
+      <a href="mailto:saketsourav3@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v14H2ZM2 6l10 7 10-7"/></svg>saketsourav3@gmail.com</a>
+      <a href="tel:+918427258749"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h5l2 5-3 2q2 5 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>+91 84272 58749</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="footer-main">
+    <div>
+      <a class="brand" href="#hero"><img src="mark.svg" width="28" height="28" alt="">Saket Sourav</a>
+      <p>Frontend-Focused Full-Stack Software Engineer</p>
+    </div>
+    <div class="footer-links" role="navigation" aria-label="Portfolio">
+      <a href="#projects">Work</a>
+      <a href="#clients">Client projects</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Knightsaket007">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/saket-sourav-755115285">LinkedIn ↗</a>
+    </div>
+  </div>
+  <div class="footer-base">
+    <small>© 2026 Saket Sourav</small>
+    <a href="#hero">Back to top ↑</a>
+  </div>
+</footer>
 </body>
-
 </html>
