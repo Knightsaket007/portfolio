@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BookNevo | Restaurant booking logic and UX by Saket Sourav</title>
+  <meta name="description" content="How Saket Sourav translates restaurant operations into booking workflows for BookNevo, a pre-launch SaaS for independent venues in Australia and New Zealand.">
+  <link rel="canonical" href="https://saketsourav.online/booknevo.html">
+  <link rel="icon" href="mark.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://saketsourav.online/booknevo.html">
+  <meta property="og:title" content="BookNevo · Designing restaurant booking workflows">
+  <meta property="og:description" content="Saket Sourav on the business rules behind a simple guest booking experience.">
+  <meta property="og:image" content="https://saketsourav.online/asset_webp/booknevo.webp">
+  <meta property="og:image:alt" content="BookNevo pre-launch website">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light')
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+  <script defer src="site.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "BookNevo: How do you turn restaurant availability into a booking experience?",
+    "url": "https://saketsourav.online/booknevo.html",
+    "image": "https://saketsourav.online/asset_webp/booknevo.webp",
+    "author": {
+      "@type": "Person",
+      "@id": "https://saketsourav.online/#saket",
+      "name": "Saket Sourav",
+      "url": "https://saketsourav.online/"
+    },
+    "about": {"@type": "SoftwareApplication", "name": "BookNevo", "url": "https://booknevo.com/", "creativeWorkStatus": "Pre-launch"}
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#story">Skip to case study</a>
+<header>
+  <nav aria-label="Main">
+    <a class="brand" href="index.html#hero"><img src="mark.svg" width="34" height="34" alt="">Saket Sourav</a>
+    <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button>
+    <div id="links">
+      <a href="index.html#projects">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#skills">Skills</a>
+    </div>
+    <button id="theme" aria-label="Toggle light theme"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button>
+    <a class="btn" href="index.html#contact">Get in touch <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </nav>
+</header>
+<main id="story" tabindex="-1">
+  <a class="back" href="index.html#booknevo">← Personal projects</a>
+  <p class="label">BookNevo · Independent SaaS · Pre-launch</p>
+  <h1>How do you turn restaurant availability into a booking experience?</h1>
+  <p class="intro-text">I’m Saket Sourav. I’m building BookNevo for independent restaurants in Australia and New Zealand. My goal is to let guests book directly on a restaurant’s website while staff manage reservations and availability in one place.</p>
+  <figure>
+    <img src="asset_webp/booknevo.webp" width="900" height="562" alt="BookNevo homepage with a sample daily reservation view">
+    <figcaption>Public pre-launch preview with illustrative bookings. <a href="https://booknevo.com/">Visit BookNevo ↗</a></figcaption>
+  </figure>
+  <h2>What makes a time bookable?</h2>
+  <p>A restaurant can be open at 7 pm without being able to take a particular booking. That distinction changes how I approach the feature. Opening hours describe the venue. Availability answers a guest’s question about a specific visit.</p>
+  <p>Consider a guest who finds a time for two, then changes the party size to six. The original time may no longer work. I use examples like this to turn a broad requirement like “let guests edit a booking” into concrete questions for the interface.</p>
+  <aside>
+    <h2>How I’d review that interaction</h2>
+    <dl>
+      <dt>What changed?</dt><dd>The number of guests changed. The date and preferred time still tell us what the guest wants.</dd>
+      <dt>What needs checking?</dt><dd>Whether the restaurant can still accept the new party at the selected time.</dd>
+      <dt>What should the guest see?</dt><dd>If the time no longer works, explain why the selection changed and offer available alternatives without making the guest start again.</dd>
+    </dl>
+  </aside>
+  <h2>One reservation, two different interfaces</h2>
+  <p>The guest needs a clear next step. The restaurant team needs to see what’s already booked and manage what it can offer. I work on both sides, from the staff reservation workflow to the booking interface embedded on the venue’s own site.</p>
+  <p>My design principle is to keep the operational decisions with the restaurant. A guest should be able to choose a suitable time without learning how the venue organises a service.</p>
+  <h2>What I own</h2>
+  <p>I’m responsible for defining requirements, translating them into availability rules, and building the reservation workflows and website integration. Working across those pieces lets me trace a change in a restaurant requirement all the way to the choices a guest sees.</p>
+  <p>BookNevo is preparing for launch. The party-size example illustrates how I reason about a requirement during design.</p>
+  <div class="story-end">
+    <a href="index.html#about">More about Saket →</a>
+    <a class="btn primary" href="index.html#contact">Get in touch ↗</a>
+  </div>
+</main>
+</body>
+</html>

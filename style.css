@@ -151,6 +151,9 @@ article summary { width: fit-content }
 .visit { float: right; font-size: 13px; padding: 13px 0 5px }
 .visit:hover { text-decoration: underline }
 .direct { display: block; border-top: 1px solid var(--line); text-align: right; font-size: 13px; padding-top: 12px; height: 43px; color: var(--accent) }
+.study-link { display: block; border-top: 1px solid var(--line); padding-block: 12px; font-size: 13px; font-weight: 600 }
+.reading { display: inline-block; margin-top: 12px; padding-block: 6px; color: var(--accent); font-weight: 600; font-size: 14px }
+.reading:hover, .study-link:hover, #story a:not(.btn):hover { text-decoration: underline }
 #seats { grid-column: 1/-1 }
 #seats .copy { padding-block: 12px }
 #seats .copy > p { min-height: 0 }
@@ -281,3 +284,17 @@ footer .brand { width: fit-content; color: var(--text); padding: 0 0 5px }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important }
 }
+
+/* Long-form project notes */
+#story { width: min(90%, 720px); margin: 0 auto; padding: 32px 0 56px; font-size: 17px; line-height: 1.75 }
+#story .back { display: inline-block; margin-bottom: 38px; font-size: 14px; color: var(--muted) }
+#story h1 { font-size: clamp(34px, 5vw, 52px); text-wrap: balance }
+#story .intro-text { color: var(--text); font-size: 1.08em }
+#story figure { margin: 36px 0 }
+#story img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 10px }
+#story figcaption { margin-top: 10px; color: var(--muted); font-size: 13px }
+#story a:not(.btn) { color: var(--accent) }
+#story h2 { margin: 40px 0 12px; font-size: clamp(23px, 3vw, 28px) }
+#story aside { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: clamp(18px, 4vw, 30px); margin-top: 26px }
+#story aside h2 { margin: 0 0 22px; font-size: 20px }
+.story-end { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 14px }

@@ -30,34 +30,38 @@ document.addEventListener('keydown', event => {
   }
 })
 
-// Both collections are visible until the controls are ready.
-const filters = [...document.querySelectorAll('.filters button')]
-const panels = filters.map(button => document.getElementById(button.getAttribute('aria-controls')))
+if (document.querySelector('.filters')) setupCollections()
 
-function selectWork(index) {
+// Both collections are visible until the controls are ready.
+function setupCollections() {
+  const filters = [...document.querySelectorAll('.filters button')]
+  const panels = filters.map(button => document.getElementById(button.getAttribute('aria-controls')))
+
+  function selectWork(index) {
+    filters.forEach((button, i) => {
+      button.setAttribute('aria-pressed', i === index)
+      panels[i].hidden = i !== index
+    })
+  }
+
   filters.forEach((button, i) => {
-    button.setAttribute('aria-pressed', i === index)
-    panels[i].hidden = i !== index
+    button.addEventListener('click', () => selectWork(i))
+  })
+
+  function revealProject() {
+    const target = document.getElementById(location.hash.slice(1))
+    const index = panels.findIndex(panel => panel.contains(target))
+    if (index < 0) return
+    selectWork(index)
+    target.scrollIntoView()
+  }
+
+  selectWork(0)
+  document.querySelector('.filters').hidden = false
+  revealProject()
+  window.addEventListener('hashchange', revealProject)
+  // Reveal the target before native anchor navigation, even on a repeated hash.
+  document.querySelectorAll('a[href="#clients"]').forEach(link => {
+    link.addEventListener('click', () => selectWork(0))
   })
 }
-
-filters.forEach((button, i) => {
-  button.addEventListener('click', () => selectWork(i))
-})
-
-function revealProject() {
-  const target = document.getElementById(location.hash.slice(1))
-  const index = panels.findIndex(panel => panel.contains(target))
-  if (index < 0) return
-  selectWork(index)
-  target.scrollIntoView()
-}
-
-selectWork(0)
-document.querySelector('.filters').hidden = false
-revealProject()
-window.addEventListener('hashchange', revealProject)
-// Reveal the target before native anchor navigation, even on a repeated hash.
-document.querySelectorAll('a[href="#clients"]').forEach(link => {
-  link.addEventListener('click', () => selectWork(0))
-})

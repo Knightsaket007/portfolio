@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Saket Sourav | Frontend-Focused Full-Stack Software Engineer</title>
-  <meta name="description" content="Frontend-focused full-stack software engineer building data-driven applications, SaaS products and business-oriented software solutions using React, Next.js, TypeScript and Node.js.">
+  <title>Saket Sourav | Frontend &amp; Full-Stack Engineer · React &amp; Next.js</title>
+  <meta name="description" content="Saket Sourav builds React and Next.js apps with complex booking and CRM business logic. Open to frontend, full-stack and Forward Deployed Engineer (FDE) roles.">
   <link rel="canonical" href="https://saketsourav.online/">
   <link rel="icon" href="mark.svg">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://saketsourav.online/">
   <meta property="og:title" content="Saket Sourav | Frontend-Focused Full-Stack Software Engineer">
-  <meta property="og:description" content="Frontend-focused full-stack software engineer building data-driven applications, SaaS products and business-oriented software solutions using React, Next.js, TypeScript and Node.js.">
+  <meta property="og:description" content="See how Saket Sourav turns business rules into booking interfaces and CRM integrations. Open to roles in New Zealand, Australia and Europe.">
   <meta property="og:image" content="https://saketsourav.online/preview.png">
   <meta property="og:image:alt" content="Saket Sourav, Frontend-Focused Full-Stack Software Engineer">
   <meta name="twitter:card" content="summary_large_image">
@@ -29,7 +29,11 @@
   "url": "https://saketsourav.online/",
   "mainEntity": {
     "@type": "Person",
+    "@id": "https://saketsourav.online/#saket",
     "name": "Saket Sourav",
+    "homeLocation": { "@type": "Country", "name": "India" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Guru Nanak Dev University" },
+    "description": "Frontend-focused full-stack engineer specialising in business logic and API integrations for booking and CRM applications. Interested in frontend, full-stack and Forward Deployed Engineer (FDE) roles in New Zealand, Australia and Europe.",
     "url": "https://saketsourav.online/",
     "jobTitle": "Frontend-Focused Full-Stack Software Engineer",
     "sameAs": [
@@ -45,6 +49,9 @@
       "Next.js",
       "TypeScript",
       "Node.js",
+      "REST API design",
+      "Business logic",
+      "PostgreSQL",
       "Reservation systems",
       "CRM integration"
     ]
@@ -53,9 +60,10 @@
     {
       "@type": "CreativeWork",
       "name": "BookNevo",
-      "description": "An independent product for restaurants to manage reservations, define availability and take bookings on their own websites.",
+      "description": "Independent reservation SaaS for restaurants in Australia and New Zealand, currently preparing for launch.",
+      "creator": { "@id": "https://saketsourav.online/#saket" },
       "creativeWorkStatus": "Pre-launch",
-      "url": "https://saketsourav.online/#booknevo",
+      "url": "https://saketsourav.online/booknevo.html",
       "about": {
         "@type": "Thing",
         "name": "BookNevo",
@@ -300,17 +308,9 @@
           <div class="copy">
             <small>Independent SaaS · Pre-launch</small>
             <h3>BookNevo</h3>
-            <p>Restaurant availability rules, reservations and embedded online booking.</p>
+            <p>My reservation SaaS for independent restaurants in Australia and New Zealand.</p>
             <a class="visit" href="https://booknevo.com/" aria-label="Visit site for BookNevo">Visit site ↗</a>
-            <details>
-              <summary>Case study<span class="sr"> for BookNevo</span></summary>
-              <h4>Business problem</h4>
-              <p>How can a restaurant offer online booking without asking staff to manage a separate set of availability rules?</p>
-              <h4>My contribution</h4>
-              <p>I’m developing BookNevo end to end, from defining the reservation rules to building the staff workflow and embeddable booking interface.</p>
-              <h4>Engineering challenge and solution</h4>
-              <p>The key constraint is consistency. The times a guest can select on a restaurant’s website need to reflect the availability the team manages in BookNevo. I use those rules to drive the booking choices in the embed.</p>
-            </details>
+            <a class="study-link" href="booknevo.html">Case study →</a>
           </div>
         </article>
         <article id="picfer">
@@ -318,14 +318,14 @@
           <div class="copy">
             <small>AI image editor</small>
             <h3>Backdrop Master / Picfer</h3>
-            <p>Layered canvas editing, background removal and autosave.</p>
+            <p>Layered image editing and autosave with Next.js, TypeScript and MongoDB.</p>
             <a class="visit" href="https://backdrop-master-07.vercel.app/" aria-label="Visit site for Backdrop Master / Picfer">Visit site ↗</a>
             <details>
               <summary>Case study<span class="sr"> for Backdrop Master / Picfer</span></summary>
               <h4>Business problem</h4>
               <p>How can someone build a layered composition and come back later to keep editing it?</p>
               <h4>My contribution</h4>
-              <p>I built drag-and-drop canvas tools, integrated background removal and added authentication and asset management.</p>
+              <p>I built drag-and-drop canvas tools, integrated background removal and added authentication and Cloudinary asset management.</p>
               <h4>Engineering challenge and solution</h4>
               <p>A flattened image loses the position and order of its layers. I used persistent editing state and autosave so the composition stays editable, with API integrations for working with assets.</p>
             </details>
@@ -337,16 +337,7 @@
             <small>Three.js · WebGL</small>
             <h3>Interactive 3D Globe</h3>
             <p>Explore locations with zoom, rotation and custom markers.</p>
-            <a class="visit" href="https://glob3d.netlify.app/" aria-label="Visit site for Interactive 3D Globe">Visit site ↗</a>
-            <details>
-              <summary>Case study<span class="sr"> for Interactive 3D Globe</span></summary>
-              <h4>Business problem</h4>
-              <p>How can someone explore geographic points from a global view down to a single location?</p>
-              <h4>My contribution</h4>
-              <p>I built the globe with Three.js and WebGL, including zoom and rotation controls.</p>
-              <h4>Engineering challenge and solution</h4>
-              <p>A location needs to stay associated with its point on the globe as the view changes. I combined customisable markers and labels with navigation around the sphere.</p>
-            </details>
+            <a class="direct" href="https://glob3d.netlify.app/" aria-label="Visit site for Interactive 3D Globe">Visit site ↗</a>
           </div>
         </article>
       </div>
@@ -355,12 +346,12 @@
         <a class="row" href="https://flexflow-css.netlify.app/">
           <img src="asset_webp/flexflow.webp" loading="lazy" alt="">
           <b>FlexFlow CSS ↗</b>
-          <span>Utility framework with components and an interactive playground</span>
+          <span>CSS utility library published on npm with interactive documentation and a live playground</span>
         </a>
         <a class="row" href="https://github.com/Knightsaket007/Fylam">
           <img src="asset_webp/fylam.webp" loading="lazy" alt="">
           <b>Fylam · GitHub ↗</b>
-          <span>Personal AI prototype for document analysis, generation and editing</span>
+          <span>Personal Next.js prototype that extracts text from PDF résumés and uses the Gemini API to return structured information</span>
         </a>
         <a class="row" href="https://juspay-ui-dashboard.vercel.app">
           <img src="asset_webp/dashboardUi.webp" loading="lazy" alt="">
@@ -373,9 +364,10 @@
   <section id="about" class="split">
     <div><p class="label">About me</p><h2>Engineering with a business-first mindset.</h2></div>
     <div>
-      <p>I’m Saket, a frontend-focused full-stack engineer. In 2.5 years I’ve worked on 10+ projects, from booking platforms and CRM systems to my own reservation SaaS.</p>
+      <p>I’m Saket Sourav, a frontend-focused full-stack software engineer based in India. I’ve spent 2.5 years building software across 10+ projects with React, Next.js, TypeScript and Node.js.</p>
       <p>I start with the decisions people need to make. Which seats can a traveller select? What should an agent see when opening a record? Those answers shape the interface and the business rules behind it.</p>
-      <p>I take features from the first conversation through implementation, learning new tools when the problem calls for them.</p>
+      <p>On BookNevo, my independent pre-launch SaaS, I own the work from defining restaurant requirements to building the booking experience.</p>
+      <a class="reading" href="booknevo.html">How I approach booking logic in BookNevo →</a>
     </div>
   </section>
   <section id="experience" class="split">
@@ -384,13 +376,13 @@
       <div>
         <div class="job"><h3>Veenus Mind Media</h3><small><time datetime="2024-11">November 2024</time> – Present</small></div>
         <b>Full-Stack Web Developer</b>
-        <p>I develop hotel and flight booking features and CRM workflows. My work includes reusable React components, advanced search and pagination, and building and optimising REST APIs with Node.js and Express.</p>
+        <p>I translate hotel, flight and CRM requirements into reusable React components and REST APIs with Node.js and Express. I built interactive seat maps, advanced search and server-side pagination.</p>
         <p>I also troubleshoot authentication, server and deployment issues.</p>
       </div>
       <div>
         <div class="job"><h3>Ride Evee</h3><small><time datetime="2024-06">June 2024</time> – <time datetime="2024-11">November 2024</time></small></div>
         <b>Frontend Developer</b>
-        <p>I built responsive React and Next.js modules and connected forms to APIs to reduce manual entry. I worked with the team to deliver 8+ features and resolve 15+ UI and usability issues.</p>
+        <p>I built responsive React and Next.js modules and connected forms to APIs, reducing manual data entry by 25%. I worked with the team to deliver 8+ features and resolve 15+ UI and usability issues.</p>
         <p>I refactored legacy CSS into modules and built reusable components. Average page load time fell by about 21%.</p>
       </div>
     </div>
@@ -401,11 +393,11 @@
       <dt>Frontend engineering</dt>
       <dd>React.js, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS</dd>
       <dt>Backend and integrations</dt>
-      <dd>Node.js, Express.js, REST APIs, third-party APIs, authentication, business logic</dd>
+      <dd>Node.js, Express.js, REST API design, third-party and AI API integrations, authentication, business logic</dd>
       <dt>Databases</dt>
-      <dd>PostgreSQL (Supabase), MongoDB, MySQL (basic)</dd>
+      <dd>SQL, PostgreSQL (Supabase), MongoDB, MySQL (basic)</dd>
       <dt>Development tools</dt>
-      <dd>Git, GitHub, Docker (local development), Vercel, Netlify, Jira</dd>
+      <dd>Git, GitHub, Docker (local development), Vercel, Netlify, Jira, AWS Amplify (exploring)</dd>
       <dt>Engineering capabilities</dt>
       <dd>Reusable components, responsive applications, performance optimisation, debugging, API-driven workflows and product development</dd>
     </dl>
@@ -414,11 +406,13 @@
     <div>
       <p class="available">Open to opportunities</p>
       <h2>Get in touch</h2>
-      <p>I’m available for full-time roles and freelance projects worldwide, including remote work and relocation.</p>
+      <p>I’m based in India and open to remote work or relocation to New Zealand, Australia or Europe.</p>
+      <p>I’m looking for frontend and full-stack roles. I’m also interested in Forward Deployed Engineer (FDE) roles where I can work directly with customers to turn complex business rules into software.</p>
+      <p>For a copy of my CV, email me or message me on LinkedIn.</p>
     </div>
     <div class="contacts">
       <a href="mailto:saketsourav3@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v14H2ZM2 6l10 7 10-7"/></svg>saketsourav3@gmail.com</a>
-      <a href="tel:+918427258749"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h5l2 5-3 2q2 5 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>+91 84272 58749</a>
+      <a href="https://www.linkedin.com/in/saket-sourav-755115285"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h18v18H3ZM7 10v7M7 7v.2M11 10v7m0-4a3 3 0 0 1 6 0v4"/></svg>Message me on LinkedIn</a>
     </div>
   </section>
 </main>
